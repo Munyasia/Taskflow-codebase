@@ -1,0 +1,7 @@
+node_modules/
+
+# transient: writeDB writes here then renames over data/db.json
+data/db.json.tmp
+
+*.stackdump
+.DS_Store
